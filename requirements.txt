@@ -1,0 +1,6 @@
+aiogram==3.29.1
+python-dotenv
+aiohttp
+aiofiles
+magic-filter
+pydantic
